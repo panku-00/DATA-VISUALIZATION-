@@ -1,0 +1,7 @@
+streamlit
+pandas
+pygwalker
+scikit-learn
+fpdf
+google-generativeai
+plotly
